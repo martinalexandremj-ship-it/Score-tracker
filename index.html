@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Game Score Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Game Score Tracker</h1>
+
+  <section id="playerSetup">
+    <h2>Enter up to 5 player names</h2>
+    <form id="playerForm">
+      <div id="playerInputs">
+        <input type="text" placeholder="Player 1" required />
+        <input type="text" placeholder="Player 2" required />
+        <input type="text" placeholder="Player 3" />
+        <input type="text" placeholder="Player 4" />
+        <input type="text" placeholder="Player 5" />
+      </div>
+      <button type="submit">Start Game</button>
+    </form>
+  </section>
+
+  <section id="gameSection" style="display:none;">
+    <div id="statsSummary"></div>
+
+    <table id="scoreTable">
+      <thead>
+        <tr id="headerRow">
+          <th>Game #</th>
+        </tr>
+      </thead>
+      <tbody id="scoreBody"></tbody>
+      <tfoot id="totalsFooter"></tfoot>
+    </table>
+
+    <form id="scoreForm">
+      <h3>Enter scores for next game</h3>
+      <div id="scoreInputs"></div>
+      <button type="submit">Add Game</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
